@@ -1,0 +1,7 @@
+
+deps/
+__pycache__/
+*.so
+cache/*
+!cache/score*.wav
+EXPORT/
